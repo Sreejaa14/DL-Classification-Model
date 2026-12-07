@@ -196,8 +196,8 @@ class_report = classification_report(
     target_names=[str(i) for i in label_encoder.classes_],
 )
 
-print("Name: KAVINKUMAR R")
-print("Register No: 212225240070")
+print("Name: SREEJAA R")
+print("Register No: 212225220101")
 print(f"Test Accuracy: {accuracy * 100:.2f}%")
 print("Confusion Matrix:")
 print(conf_matrix)
