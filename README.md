@@ -38,7 +38,7 @@ Display the test accuracy, confusion matrix, and classification report.
 ### Register Number: 212225220101
 
 ```
-```python
+
 # Import Libraries
 import torch
 import torch.nn as nn
@@ -212,8 +212,8 @@ with torch.no_grad():
 
 
 # Display Prediction
-print("\nName: ENTER YOUR NAME")
-print("Register No: ENTER YOUR REGISTER NUMBER")
+print("\nName: SREEJAA R")
+print("Register No: 212225220101")
 
 print(f'Predicted class for sample input: {predicted_class_label}')
 
