@@ -227,7 +227,7 @@ print(f'Actual class for sample input: {iris.target_names[y_test[5].item()]}')
 
 ### OUTPUT
 
-<img width="303" height="390" alt="image" src="https://github.com/user-attachments/assets/1a6dc5cb-9205-47e8-b8c5-c32d45d1d130" />
+<img width="398" height="425" alt="image" src="https://github.com/user-attachments/assets/80146d9b-3ab9-40fe-b58f-613523c40dc9" />
 
 
 ## Confusion Matrix
