@@ -222,7 +222,7 @@ print(f'Actual class for sample input: {iris.target_names[y_test[5].item()]}')
 
 
 ### Dataset Information
-<img width="803" height="360" alt="image" src="https://github.com/user-attachments/assets/bff03046-366e-428f-98c8-d5fbb5a44b3d" />
+<img width="1033" height="652" alt="image" src="https://github.com/user-attachments/assets/9e139c6b-6897-4652-a88d-44ae91c441d2" />
 
 
 ### OUTPUT
@@ -232,17 +232,16 @@ print(f'Actual class for sample input: {iris.target_names[y_test[5].item()]}')
 
 ## Confusion Matrix
 
-<img width="728" height="596" alt="image" src="https://github.com/user-attachments/assets/9cd333f4-cdcb-4230-843a-b881ea28b42a" />
+<img width="728" height="596" alt="629213857-9cd333f4-cdcb-4230-843a-b881ea28b42a" src="https://github.com/user-attachments/assets/1ede31e6-fdd3-4e60-a848-ccb6e40a4ff5" />
 
 
 ## Classification Report
-
-<img width="614" height="271" alt="image" src="https://github.com/user-attachments/assets/e37d7072-d4e8-40d0-8648-8034910f0817" />
+<img width="616" height="261" alt="image" src="https://github.com/user-attachments/assets/d4494c0f-fe4e-462b-9467-6738f0cc63d5" />
 
 
 ### New Sample Data Prediction
 
-<img width="230" height="50" alt="image" src="https://github.com/user-attachments/assets/5630e598-c7b8-4433-ba51-7199e502854e" />
+<img width="317" height="46" alt="image" src="https://github.com/user-attachments/assets/a03ce5dd-b018-4c3c-9b5c-303a907a10c4" />
 
 
 ## RESULT
