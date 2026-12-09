@@ -245,4 +245,4 @@ print(f'Actual class for sample input: {iris.target_names[y_test[5].item()]}')
 
 
 ## RESULT
-Include your result here
+Thus, the Neural Network Classification Model was successfully implemented to classify Iris flowers with good accuracy.
